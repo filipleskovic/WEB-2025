@@ -7,6 +7,7 @@ import {
   updateArticle,
 } from "../Api/axios";
 import ArticleTable from "../components/articles/ArticleTable";
+import { CategoryType } from "../parses/CategoryParser";
 
 function AdminPage() {
   const [articles, setArticles] = useState([]);
@@ -195,13 +196,18 @@ function AdminPage() {
                     <label htmlFor="category" className="form-label">
                       Category
                     </label>
-                    <input
-                      type="number"
-                      className="form-control"
+                    <select
                       id="category"
+                      className="form-select"
                       value={formData.category}
                       onChange={handleChange}
-                    />
+                    >
+                      {Object.entries(CategoryType).map(([key, label]) => (
+                        <option key={key} value={key}>
+                          {label}
+                        </option>
+                      ))}
+                    </select>
                   </div>
                   <button type="submit" className="btn btn-success w-100">
                     {editingId ? "Update" : "Create"}

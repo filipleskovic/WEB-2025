@@ -17,7 +17,6 @@ export default function ArticleCard({ article }) {
     try {
       const user = auth.currentUser;
       if (!user) {
-        alert("You must be logged in to add items to the cart.");
         return;
       }
 
@@ -28,13 +27,11 @@ export default function ArticleCard({ article }) {
         articleId: article.id,
         quantity: quantity,
       });
-
-      alert(`Dodano ${quantity} artikala: ${article.name}`);
       setShowModal(false);
       setQuantity(1);
     } catch (error) {
       console.error("Error adding to cart:", error);
-      alert("Failed to add item to cart.");
+
     }
   };
 

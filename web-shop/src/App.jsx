@@ -12,14 +12,13 @@ import styles from "./App.module.css";
 import CartPage from "./pages/CartPage";
 
 export default function App() {
-  const [user, setUser] = useState(null); // Firebase user object
-  const [isAdmin, setIsAdmin] = useState(false); // Admin flag
+  const [user, setUser] = useState(null);
+  const [isAdmin, setIsAdmin] = useState(false);
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, async (firebaseUser) => {
       if (firebaseUser) {
         setUser(firebaseUser);
-        // Dohvati isAdmin iz Firestore
         const userDoc = await getDoc(doc(db, "users", firebaseUser.uid));
         setIsAdmin(userDoc.exists() ? userDoc.data().isAdmin : false);
       } else {
@@ -44,7 +43,7 @@ export default function App() {
         <Link to="/cart">Cart</Link>
         {isAdmin && <Link to="/admin">Admin</Link>}
         {user ? (
-          <button onClick={handleLogout} className="btn btn-link">
+          <button onClick={handleLogout} className="btn">
             Logout
           </button>
         ) : (

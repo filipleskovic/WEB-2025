@@ -14,10 +14,12 @@ namespace WebShop.Controllers
     {
         private readonly ICartRepository cartRepository;
         private readonly ICartArticleRepository cartArticleRepository;
-        public CartController(ICartRepository cartRepository,ICartArticleRepository cartArticleRepository)
+        private readonly IArticleRepository articleRepository;
+        public CartController(ICartRepository cartRepository,ICartArticleRepository cartArticleRepository,IArticleRepository articleRepository)
         {
             this.cartRepository = cartRepository;
             this.cartArticleRepository = cartArticleRepository;
+            this.articleRepository = articleRepository;
         }
         [HttpPost]
         public async Task<IActionResult> CreateCartArticleAsync([FromBody] CartCreateModel model)
@@ -57,5 +59,34 @@ namespace WebShop.Controllers
                 return new JsonResult($"Internal server error: {ex.InnerException.Message}") { StatusCode = StatusCodes.Status500InternalServerError };
             }
         }
+        [HttpPut("{userId}")]
+        public async Task<IActionResult> FinishCartAsync(string userId)
+        {
+            try
+            {
+                var result = await cartRepository.GetCartAsync(userId);
+                if (result == null)
+                {
+                    return new JsonResult("Cart not found ") { StatusCode = StatusCodes.Status404NotFound };
+                }
+                else
+                {
+                    await cartRepository.SoftDeleteArticleAsync(result);
+                    IList<CartArticle> cartArticles = await cartArticleRepository.GetCartArticlesAsync(result.Id);
+                    foreach(var cartArticle in cartArticles)
+                    {
+                        await articleRepository.ChangeArticleQuantityAsync(cartArticle.Article, cartArticle.Quantity);
+                    }
+
+                }
+                return new JsonResult("Succcesfully finished cart") { StatusCode = StatusCodes.Status200OK };
+
+            }
+            catch (Exception ex)
+            {
+                return new JsonResult($"Internal server error: {ex.InnerException.Message}") { StatusCode = StatusCodes.Status500InternalServerError };
+            }
+        }
     }
+    
 }

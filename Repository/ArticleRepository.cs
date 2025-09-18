@@ -23,10 +23,17 @@ namespace WebShop.Services
         {
             return await _context.Articles.Where(x => x.Id == id && !x.IsDeleted).AsTracking().FirstOrDefaultAsync();
         }
-
+       
         public async Task<IList<Article>> GetArticlesAsync(CategoryType categoryType)
         {
-            return await _context.Articles.Where(x=> !x.IsDeleted).ToListAsync();
+            if (categoryType == 0)
+            {
+                return await _context.Articles.Where(x => !x.IsDeleted).ToListAsync();
+
+            }
+            else
+                return await _context.Articles.Where(x => !x.IsDeleted && x.Category==categoryType).ToListAsync();
+
         }
 
         public async Task SoftDeleteArticleAsync(Article article)
@@ -45,6 +52,11 @@ namespace WebShop.Services
             article.Image=newArticle.Image;
 
            await _context.SaveChangesAsync();
+        }
+        public async Task ChangeArticleQuantityAsync(Article article, int quanity)
+        {
+            article.Quantity -= quanity;
+            await _context.SaveChangesAsync();
         }
     }
 }

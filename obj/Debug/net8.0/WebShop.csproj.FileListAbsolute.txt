@@ -181,3 +181,4 @@ C:\Users\Filip\source\repos\WebShop\bin\Debug\net8.0\Newtonsoft.Json.dll
 C:\Users\Filip\source\repos\WebShop\bin\Debug\net8.0\System.Management.dll
 C:\Users\Filip\source\repos\WebShop\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Management.dll
 C:\Users\Filip\source\repos\WebShop\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Filip\source\repos\WebShop\obj\Debug\net8.0\WebShop.sourcelink.json

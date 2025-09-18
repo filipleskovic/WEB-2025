@@ -11,6 +11,8 @@ namespace WebShop.Services.Interface
         Task CreateArticleAsync(Article  model);
         Task UpdateArticleAsync(Article article, ArticleCreateModel model);
         Task  SoftDeleteArticleAsync(Article article);
+        Task ChangeArticleQuantityAsync(Article article, int quantity);
+
 
     }
 }

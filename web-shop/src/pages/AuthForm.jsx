@@ -1,4 +1,3 @@
-// AuthForm.jsx
 import { useState } from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { auth, db } from "../firebase";
@@ -12,7 +11,7 @@ import { useNavigate } from "react-router-dom";
 function AuthForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
-  const [isAdmin, setIsAdmin] = useState(false); // checkbox za admin
+  const [isAdmin, setIsAdmin] = useState(false);
   const [error, setError] = useState("");
   const [isLogin, setIsLogin] = useState(true);
   const navigate = useNavigate();
@@ -23,7 +22,7 @@ function AuthForm() {
       email,
       password
     );
-    return userCredential.user.getIdToken(); // Firebase token
+    return userCredential.user.getIdToken();
   };
 
   const handleSignup = async () => {
@@ -34,7 +33,6 @@ function AuthForm() {
     );
     const uid = userCredential.user.uid;
 
-    // Sprema u Firestore s uid kao dokument ID
     await setDoc(doc(db, "users", uid), {
       email,
       isAdmin,
@@ -49,7 +47,7 @@ function AuthForm() {
       const token = isLogin ? await handleLogin() : await handleSignup();
       console.log("Firebase ID Token:", token);
       setError("");
-      navigate("/"); // ide na home nakon login/signup
+      navigate("/");
     } catch (err) {
       setError(
         isLogin

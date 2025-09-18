@@ -11,5 +11,8 @@ namespace WebShop.Repository.Interface
         Task CreateCartArticleAsync(CartArticle model);
         Task UpdateCartArticleAsync(CartArticle cartArticle, CartArticle model);
         Task DeleteCartArticleAsync(CartArticle cartArticle);
+        Task<CartArticle?> GetCartArticleByArticleIdAsync(int cartId, int articleId);
+        Task UpdateQuantityAsync(CartArticle cartArticle, int quantity);
+        Task SetNewQuantityAsync(CartArticle cartArticle, int quantity);
     }
 }

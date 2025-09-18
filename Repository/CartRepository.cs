@@ -26,9 +26,10 @@ namespace WebShop.Repository
             return await _context.Carts.Where(x => x.IsActive && x.UserId == UserId).FirstOrDefaultAsync();
         }
 
-        public Task SoftDeleteArticleAsync(Cart cart)
+        public async Task SoftDeleteArticleAsync(Cart cart)
         {
-            throw new NotImplementedException();
+            cart.IsActive = false;
+            await _context.SaveChangesAsync();
         }
 
         public Task UpdateArticleAsync(Cart cart, Cart model)
