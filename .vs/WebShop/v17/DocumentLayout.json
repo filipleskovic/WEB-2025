@@ -1,0 +1,348 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Filip\\source\\repos\\WebShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\models\\dto\\cartarticlecreatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:models\\dto\\cartarticlecreatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\repository\\interface\\icartarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:repository\\interface\\icartarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\repository\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:repository\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\controllers\\cartarticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:controllers\\cartarticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\repository\\cartarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:repository\\cartarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\models\\dto\\cartcreatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:models\\dto\\cartcreatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\models\\dto\\articlecreatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:models\\dto\\articlecreatemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\migrations\\20250918011415_step002.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:migrations\\20250918011415_step002.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\repository\\interface\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:repository\\interface\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\models\\cartarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:models\\cartarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\webshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:webshopcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\repository\\interface\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:repository\\interface\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|c:\\users\\filip\\source\\repos\\webshop\\models\\enum\\categorytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{164D4D90-5A98-4497-90FE-FC4A07CE260F}|WebShop.csproj|solutionrelative:models\\enum\\categorytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:31:32.299Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwDsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T01:06:45.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\CartArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\CartArticleRepository.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\CartArticleRepository.cs",
+              "RelativeToolTip": "Repository\\CartArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwCAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:35:56.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\ArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\ArticleRepository.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\ArticleRepository.cs",
+              "RelativeToolTip": "Repository\\ArticleRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:32:26.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICartArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\Interface\\ICartArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interface\\ICartArticleRepository.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\Interface\\ICartArticleRepository.cs",
+              "RelativeToolTip": "Repository\\Interface\\ICartArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:33:44.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CartArticleCreateModel.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\DTO\\CartArticleCreateModel.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\CartArticleCreateModel.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\DTO\\CartArticleCreateModel.cs",
+              "RelativeToolTip": "Models\\DTO\\CartArticleCreateModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:57:53.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CartArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Controllers\\CartArticleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartArticleController.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Controllers\\CartArticleController.cs",
+              "RelativeToolTip": "Controllers\\CartArticleController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwBsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:59:32.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T23:06:15.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\CartRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\CartRepository.cs",
+              "RelativeToolTip": "Repository\\CartRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:46:23.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartCreateModel.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\DTO\\CartCreateModel.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\CartCreateModel.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\DTO\\CartCreateModel.cs",
+              "RelativeToolTip": "Models\\DTO\\CartCreateModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:49:00.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250918011415_Step002.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Migrations\\20250918011415_Step002.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250918011415_Step002.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Migrations\\20250918011415_Step002.cs",
+              "RelativeToolTip": "Migrations\\20250918011415_Step002.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T01:15:02.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ArticleCreateModel.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\DTO\\ArticleCreateModel.cs",
+              "RelativeDocumentMoniker": "Models\\DTO\\ArticleCreateModel.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\DTO\\ArticleCreateModel.cs",
+              "RelativeToolTip": "Models\\DTO\\ArticleCreateModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T01:19:00.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\Interface\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interface\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\Interface\\ICartRepository.cs",
+              "RelativeToolTip": "Repository\\Interface\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:41:50.368Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArticleController.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "Controllers\\ArticleController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T23:06:58.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartArticle.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\CartArticle.cs",
+              "RelativeDocumentMoniker": "Models\\CartArticle.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\CartArticle.cs",
+              "RelativeToolTip": "Models\\CartArticle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:29:16.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WebShopContext.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\WebShopContext.cs",
+              "RelativeDocumentMoniker": "WebShopContext.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\WebShopContext.cs",
+              "RelativeToolTip": "WebShopContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:36:53.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\Interface\\IArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Interface\\IArticleRepository.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Repository\\Interface\\IArticleRepository.cs",
+              "RelativeToolTip": "Repository\\Interface\\IArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:33:54.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "Models\\Article.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\Article.cs",
+              "RelativeToolTip": "Models\\Article.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:29:18.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoryType.cs",
+              "DocumentMoniker": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\Enum\\CategoryType.cs",
+              "RelativeDocumentMoniker": "Models\\Enum\\CategoryType.cs",
+              "ToolTip": "C:\\Users\\Filip\\source\\repos\\WebShop\\Models\\Enum\\CategoryType.cs",
+              "RelativeToolTip": "Models\\Enum\\CategoryType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T00:16:08.626Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
